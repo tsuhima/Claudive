@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon_1024.png" width="160" alt="Claudive logo"></p>
+
 # Claudive
 
 A hands-free personal assistant for macOS, powered by Claude Code. Just talk: it listens,
@@ -24,6 +26,14 @@ Requires the Claude Code CLI (`claude`) and macOS microphone, screen-recording a
 accessibility permissions for the terminal.
 
 ## Run
+Click-to-start app with the Claudive logo (builds `~/Applications/Claudive.app` and a Desktop shortcut):
+```sh
+sh make_app.sh
+```
+Clicking it starts Claudive, or tells you it is already running. It resumes your last
+conversation; say "new conversation" to start fresh.
+
+From a terminal:
 ```sh
 .venv/bin/python claude_voice.py                       # wake word "hey Claude"
 .venv/bin/python claude_voice.py --no-wake             # always listening
@@ -40,3 +50,5 @@ Useful flags: `--stt parakeet|whisper`, `--model`, `--voice`, `--rate`, `--work`
 | `work_view.py` | MCP server: screen viewing |
 | `mac_control.py` | MCP server: control this Mac |
 | `work-voice.command` | restart-looping launcher (Login Item) |
+| `make_app.sh` | builds the clickable Claudive.app |
+| `assets/` | logo (PNG and .icns) |
