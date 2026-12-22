@@ -1,0 +1,11 @@
+numpy
+sounddevice
+onnx-asr
+onnxruntime
+huggingface-hub
+faster-whisper
+mcp
+pillow
+pyobjc-core
+pyobjc-framework-Cocoa
+pyobjc-framework-Quartz

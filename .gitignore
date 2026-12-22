@@ -1,0 +1,19 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# runtime state and logs (contain conversation content)
+voice.log
+.session*
+mcp.json
+workspace/
+
+# local backups
+*.bak*
+
+# private work context (copy work_context.example.md to create it)
+work_context.md
+
+# private settings: work folder, custom words
+local.json
